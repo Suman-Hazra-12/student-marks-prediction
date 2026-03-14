@@ -63,7 +63,7 @@ These visualizations help understand relationships between student performance f
 ```
 student-marks-prediction
 │
-├── students_big_dataset.csv
+├── students dataset.csv
 ├── app.py
 ├── model.ipynb
 └── README.md
